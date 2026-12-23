@@ -28,12 +28,16 @@ const processInput = (inputNumber:string|number|boolean) =>{
 
 
 
-const formatCoordinate = (coordinate: [number, number,string]) => {
-    const [latitude, longitude, direction] = coordinate;
-    return ` Location:   ${direction} , (${latitude} , ${longitude}) `;
-}
+// const formatCoordinate1 = (coordinate: [number, number,string]) => {
+//     const [latitude, longitude, direction] = coordinate;
+//     return ` Location:   ${direction} , (${latitude} , ${longitude}) `;
+// }
 
 
+const formatCoordinate = (coordinate: readonly [number, number, string]): string => {
+  const [latitude, longitude, locationName] = coordinate;
+  return `Location: ${locationName} (${latitude}, ${longitude})`;
+};
 
 
 const concatenateArrays = <t>(t1: t[], t2: t[], t3: t[] = []): t[] => {
@@ -99,6 +103,17 @@ class Manager extends Employee {
 const manager = new Manager("Alice",50000,"Engineering");
 
 
+
+
+
+const validateAgeAsync = async (age: number): Promise<string> => {
+  if (age < 18) {
+    throw new Error("Access Denied: Must be 18 or older");
+  }
+  return new Promise<string>((resolve) => {
+    setTimeout(() => resolve("Access Granted"), 1000);
+  });
+};
 
 
 

@@ -70,4 +70,4 @@ Real world applications->
 3. api handling
 
 Conclusion: 
-Type Narrowing is a very important feature in TypeScript where the developer get more understand in code and for that reason the maintain become more easier and that help to other developer also. The operators of type narrowing are being used in diffferent places which is also the reason of code readability.
+Type Narrowing is a very important feature in TypeScript where the developer get more understand in code and for that reason the maintain become more easier and that help to other developer also. The operators of type narrowing are being used in diffferent places which is also the reason of code readability.   
